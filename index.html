@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mara Velden — Brand, Type & Art Direction</title>
+  <meta name="description" content="Mara Velden is an independent brand, type and art direction practice with desks in Amsterdam and Basel.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="loader" id="loader" role="status" aria-live="polite" aria-label="Loading Mara Velden">
+    <div class="loader__box">
+      <div class="loader__top">
+        <span class="loader__brand">MARA VELDEN</span>
+        <span class="loader__pct tnum" id="loaderPct">00%</span>
+      </div>
+      <div class="loader__track" id="loaderTrack" aria-hidden="true"></div>
+      <div class="loader__foot">
+        <span class="loader__sprite" id="loaderSprite" aria-hidden="true"></span>
+        <span class="loader__msg" id="loaderMsg">Kerning the pixels by hand...</span>
+      </div>
+    </div>
+  </div>
+  <a class="skip" href="#view">Skip to content</a>
+
+  <header class="hdr" id="hdr">
+    <a class="logo" href="#home" aria-label="Mara Velden — index">
+      <span class="logo__word">MARA VELDEN</span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#home" data-nav="home">Index</a>
+      <a href="#work" data-nav="work">Work</a>
+      <a href="#exhibitions" data-nav="exhibitions">Exhibitions</a>
+      <a href="#about" data-nav="about">About</a>
+    </nav>
+    <div class="hdr__right">
+      <span class="clock" id="hdrClock" aria-label="Local time in Amsterdam">AMS --:--</span>
+      <a class="hdr__cta" href="#contact" data-nav="contact">Commission <span aria-hidden="true">→</span></a>
+    </div>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu">Menu</button>
+  </header>
+
+  <div class="menu" id="menu" hidden>
+    <nav aria-label="Mobile">
+      <a href="#home">Index</a>
+      <a href="#work">Work</a>
+      <a href="#exhibitions">Exhibitions</a>
+      <a href="#about">About</a>
+      <a href="#contact">Commission →</a>
+    </nav>
+    <p class="menu__foot">studio@velden-studio.example<br>Amsterdam &amp; Basel</p>
+  </div>
+
+  <main id="view" class="view" tabindex="-1"></main>
+
+  <footer class="ftr" id="ftr">
+    <div class="ftr__row">
+      <div class="ftr__pair"><span class="lbl">Studio</span><span>Mon–Thu, Amsterdam &amp; Basel</span></div>
+      <div class="ftr__pair"><span class="lbl">Write</span><a class="arrlink" href="#contact">studio@velden-studio.example <span aria-hidden="true">→</span></a></div>
+      <div class="ftr__pair"><span class="lbl">Elsewhere</span><span>Print Archive, Journal, Type Index</span></div>
+      <div class="ftr__pair"><span class="lbl">Type</span><span>Velden Type — Basalt, Kanaal</span></div>
+    </div>
+    <div class="ftr__base">
+      <span class="muted">Velden Studio, Amsterdam / Basel — Fictional portfolio template</span>
+      <span class="ftr__glyphs" aria-hidden="true">¶ § † ‡ ⁂ &amp; ※ ◊</span>
+    </div>
+  </footer>
+
+  <div class="cursor" id="cursor" aria-hidden="true"><span class="cursor__lbl" id="cursorLbl"></span></div>
+  <div class="ghosts" id="ghosts" aria-hidden="true"></div>
+  <div class="preview" id="preview" aria-hidden="true"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>const ASSET_BASE = 'https://www.gstatic.com/aistudio/starter-apps/assets/art-director-curator-portfolio/';</script>
+  <script src="data.js"></script>
+  <script src="plates.js"></script>
+  <script src="media_override.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
